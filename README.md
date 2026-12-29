@@ -1,5 +1,9 @@
 # ECS service with dummy hello world
 
+> [!IMPORTANT]
+> This repository is archived and no longer maintained.
+> It was a coding challenge for a job interview.
+
 ## Introduction
 
 It's required to deploy an ECS with a dummy container with a dummy hello world.
